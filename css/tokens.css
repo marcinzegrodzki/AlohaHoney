@@ -1,0 +1,31 @@
+/* Aloha Honey design tokens. Dark is the default theme, taken from the black label. */
+:root {
+  --bg: #15120D;
+  --surface: #221C14;
+  --raised: #2B2419;
+  --line: #3A3124;
+  --line-soft: #332B1F;
+  --line-strong: #6B5D45;
+  --text: #F4ECD8;
+  --muted: #C9BDA3;
+  --gold: #E4B04A;
+  --gold-hi: #F0C36A;
+  --ink: #1D1812;
+  --alert: #FF8A9B;
+  --alert-bg: #4A1F28;
+  --alert-fg: #FFB3BF;
+  --alert-solid: #E0526B;
+  --ok: #9FD8B5;
+  --ok-bg: #1D3729;
+  --warn: #F0C36A;
+  --warn-bg: #3D3013;
+  --r-card: 16px;
+  --r-ctl: 12px;
+  --r-big: 18px;
+  --font: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: Poppins, system-ui, -apple-system, sans-serif;
+  --tab-h: 84px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+  color-scheme: dark;
+}

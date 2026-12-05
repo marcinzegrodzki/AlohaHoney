@@ -1,0 +1,15 @@
+{
+  "name": "Aloha Honey",
+  "short_name": "Aloha Honey",
+  "description": "Apiary records, inspections and tasks for the Aloha Honey apiary.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#15120D",
+  "theme_color": "#15120D",
+  "icons": [
+    { "src": "assets/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
